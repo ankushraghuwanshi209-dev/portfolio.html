@@ -75,6 +75,9 @@ nav ul li a:hover {
     padding: 8px 11px;
     text-decoration: none;
     margin-left: 10%;
+    display: inline-block;
+    margin-top: 30px;
+    margin-bottom: 60px;
     border-radius: 8px;
     border: none;
     font-weight: bold;
