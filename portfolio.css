@@ -1,7 +1,7 @@
 * {
     margin: 0;
     padding: 0;
-    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-family: 'Poppins', sans-serif;
 }
 
 body {
@@ -107,7 +107,7 @@ p#prj {
     height: 10%;
     margin-top: 3%;
     padding: 0px;
-    font-size: 1.5rem;
+    font-size: 0.90rem;
 }
 
 .cards-container {
@@ -185,7 +185,7 @@ p#prj {
 
 .br {
     align-items: center;
-    background: (255, 255, 255, 01);
+    background: (255, 255, 255, 0.1);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
     /* transparent glassy look */
     backdrop-filter: blur(10px);
@@ -221,7 +221,7 @@ h3#pc {
     background: rgb(93, 0, 181);
     padding: 8px 15px;
     text-decoration: none;
-    margin-left: 7%;
+    margin-left: 21%;
     border-radius: 8px;
     border: none;
     font-weight: 1.1rem;
@@ -237,14 +237,11 @@ h3#pc {
 }
 
 .contact {
-
     padding: 20px;
-
     border-radius: 20px;
     margin-right: 175px;
     max-width: 200px;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
-
 }
 
 .contact h2 {
@@ -271,8 +268,9 @@ h3#pc {
     border-radius: 10px;
     outline: none;
     font-size: 15px;
-    background: rgba(255, 255, 255, 0.1);
-    color: white;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: rgb(255, 255, 255);
+    opacity: 1;
 }
 
 .contact-form button {
