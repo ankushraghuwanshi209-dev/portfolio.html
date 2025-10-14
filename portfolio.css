@@ -14,7 +14,6 @@ nav {
     align-items: center;
     justify-content: space-around;
     height: 70px;
-
 }
 
 nav ul {
@@ -58,7 +57,6 @@ nav ul li a:hover {
 
 .rightsection img {
     width: 80%;
-
 }
 
 .purple {
@@ -99,7 +97,6 @@ nav ul li a:hover {
 
 p {
     display: inline-block;
-
     margin-top: 3%;
     padding: 0px;
     font-size: 1.5rem;
@@ -116,7 +113,6 @@ p#prj {
 .cards-container {
     display: flex;
     justify-content: space-around;
-
     gap: 5px;
     padding: 50px;
 }
@@ -175,7 +171,6 @@ p#prj {
     transform: translateY(-8px) scale(1.05);
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
     background: linear-gradient(135deg, #9333ea, #a855f7);
-
 }
 
 .footer {
@@ -207,14 +202,11 @@ h3#pc {
 }
 
 .cards-container1 {
-
     display: flex;
     justify-content: space-between;
-
     margin-top: 45px;
     margin-left: 40%;
     flex-wrap: wrap;
-
 }
 
 .btn {
@@ -279,19 +271,35 @@ h3#pc {
 .contact-form button {
     background: rgb(93, 0, 181);
     border: none;
-
     border-radius: 10px;
     color: #ffffff;
     font-size: 1.1rem;
     cursor: pointer;
     transition: 0.3s ease;
-
     margin-left: 0;
 }
 
 .contact-form button:hover {
     background: #ff416c;
 }
+
+.view-btn {
+    display: inline-block;
+    background: rgb(93, 0, 181);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 60px;
+    margin-left: 40px;
+    transition: 0.3s ease;
+}
+
+.view-btn:hover {
+    background: #ff416c;
+}
+
 
 .social-links {
     margin-top: 15px;
